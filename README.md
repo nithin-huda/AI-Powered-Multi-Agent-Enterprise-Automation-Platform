@@ -1,3 +1,5 @@
+HI let start build a new project called AI-powerd multi-agent
+
 # AI-Powered Multi-Agent Enterprise Automation Platform
 
 An enterprise-grade automation platform that translates natural-language employee instructions into governed, auditable, multi-step business operations using **Java Spring Boot**, **Python FastAPI**, **LangGraph**, **Model Context Protocol (MCP)**, **React**, and **PostgreSQL**.
