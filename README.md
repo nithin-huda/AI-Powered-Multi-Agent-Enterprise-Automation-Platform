@@ -116,4 +116,9 @@ Copy `.env.example` to `.env` before running services locally:
 cp .env.example .env
 ```
 
+### Local Database Configuration
+Ensure your PostgreSQL instance is running. The application uses `hibernate.ddl-auto=update` 
+to automatically generate database schemas on startup. Ensure the database `enterprise_automation` 
+exists and is accessible using credentials configured in `backend-java/src/main/resources/application.properties`.
+
 *(Detailed per-service setup and run instructions will be added as each module is built.)*
